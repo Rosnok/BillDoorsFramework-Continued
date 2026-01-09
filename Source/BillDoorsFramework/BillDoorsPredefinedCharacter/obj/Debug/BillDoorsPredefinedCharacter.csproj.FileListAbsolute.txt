@@ -1,0 +1,12 @@
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\obj\Debug\BillDoorsPredefinedCharacter.csproj.AssemblyReference.cache
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\obj\Debug\BillDoorsPredefinedCharacter.csproj.CoreCompileInputs.cache
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\obj\Debug\BillDoor.7352BC08.Up2Date
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\obj\Debug\BillDoorsPredefinedCharacter.dll
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\obj\Debug\BillDoorsPredefinedCharacter.pdb
+C:\Users\Lance\Desktop\BillDoorsPredefinedCharacter.dll
+C:\Users\Lance\Desktop\BillDoorsPredefinedCharacter.pdb
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\bin\Debug\BillDoorsPredefinedCharacter.dll
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\bin\Debug\BillDoorsPredefinedCharacter.pdb
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\bin\Debug\0Harmony.dll
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\bin\Debug\Unity.Collections.dll
+C:\Users\Lance\Desktop\Bill Doors' Framework\Source\BillDoorsFramework\BillDoorsPredefinedCharacter\bin\Debug\Unity.Collections.LowLevel.ILSupport.dll
