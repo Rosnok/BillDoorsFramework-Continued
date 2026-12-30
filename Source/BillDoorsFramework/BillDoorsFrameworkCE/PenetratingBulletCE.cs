@@ -188,6 +188,7 @@ namespace BillDoorsFramework
                 angle = Rand.Range(-PostPenetrationDeviationAngle, PostPenetrationDeviationAngle);
             }
             this.shotRotation += angle;
+            this.shotAngle = Mathf.Min(this.shotAngle, 0f);
             Launch(launcher, new UnityEngine.Vector2(ExactPosition.x, ExactPosition.z), shotAngle, shotRotation, shotHeight, shotSpeed, equipment, Rand.Range(5, 55));
         }
 
