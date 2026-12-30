@@ -1,5 +1,4 @@
 ﻿using HarmonyLib;
-using JetBrains.Annotations;
 using RimWorld;
 using System;
 using System.Collections.Generic;
@@ -13,7 +12,6 @@ using Verse.Sound;
 
 namespace BillDoorsFramework
 {
-    [UsedImplicitly]
     [StaticConstructorOnStartup]
     public class PatchMain
     {

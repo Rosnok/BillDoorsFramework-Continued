@@ -1,4 +1,5 @@
-﻿using System.Linq;
+﻿using SmashTools;
+using System.Linq;
 using Vehicles;
 using Verse;
 using Verse.Noise;
@@ -47,8 +48,8 @@ namespace BillDoorsFramework
 
     internal class ModExtension_TurretCustom : DefModExtension
     {
-        public CurveSimple turnSpeedCurve;
+        public LinearCurve turnSpeedCurve;
 
-        public CurveSimple rotateSpeedCurve;
+        public LinearCurve rotateSpeedCurve;
     }
 }

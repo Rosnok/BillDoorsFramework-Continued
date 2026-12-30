@@ -1,6 +1,5 @@
 ﻿
 using HarmonyLib;
-using JetBrains.Annotations;
 using RimWorld;
 using RimWorld.Planet;
 using System;
@@ -13,7 +12,6 @@ using Verse;
 
 namespace BillDoorsPredefinedCharacter
 {
-    [UsedImplicitly]
     [StaticConstructorOnStartup]
     public class PatchMain
     {

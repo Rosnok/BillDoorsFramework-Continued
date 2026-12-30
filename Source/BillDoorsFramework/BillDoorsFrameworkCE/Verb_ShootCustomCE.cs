@@ -217,9 +217,9 @@ namespace BillDoorsFramework
         }
         #endregion
 
-        public override void ShiftTarget(ShiftVecReport report, Vector3 v, bool calculateMechanicalOnly = false, bool isInstant = false)
+        public override void ShiftTarget(ShiftVecReport report, Vector3 v, out float targetHeight, bool calculateMechanicalOnly = false, bool isInstant = false)
         {
-            base.ShiftTarget(report, v, calculateMechanicalOnly, isInstant);
+            base.ShiftTarget(report, v, out targetHeight, calculateMechanicalOnly, isInstant);
             if (!calculateMechanicalOnly)
             {
                 if (DataOriginOffset != null)

@@ -9,9 +9,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using UnityEngine;
-using UnityEngine.TestTools;
 using Verse;
-using static Verse.SpecificApparelRequirement;
 
 namespace BillDoorsFramework
 {

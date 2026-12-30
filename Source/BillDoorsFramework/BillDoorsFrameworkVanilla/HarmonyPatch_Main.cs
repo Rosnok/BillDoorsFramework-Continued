@@ -1,11 +1,9 @@
 ﻿using HarmonyLib;
-using JetBrains.Annotations;
 using System.Reflection;
 using Verse;
 
 namespace BillDoorsFramework
 {
-    [UsedImplicitly]
     [StaticConstructorOnStartup]
     public class PatchMain
     {
