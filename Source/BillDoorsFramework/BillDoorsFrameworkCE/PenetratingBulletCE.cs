@@ -81,6 +81,16 @@ namespace BillDoorsFramework
                 }
             }
         }
+        protected override bool CanCollideWith(Thing thing, out float dist)
+        {
+            if (attackedThings.Contains(thing))
+            {
+                dist = -1f;
+                return false;
+            }
+            return base.CanCollideWith(thing, out dist);
+        }
+
         public override void Impact(Thing hitThing)
         {
             if (attackedThings.Contains(hitThing) || penetratingPower <= PenetratingPowerBase)

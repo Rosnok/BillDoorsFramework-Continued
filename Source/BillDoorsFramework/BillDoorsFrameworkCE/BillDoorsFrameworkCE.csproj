@@ -17,13 +17,12 @@
       <HintPath>F:\SteamLibrary\steamapps\common\RimWorld\Mods\2890901044\Assemblies\CombatExtended.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="MuzzleFlashInvoker">
-      <HintPath>..\..\..\1.7\Assemblies\MuzzleFlashInvoker.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\BillDoorsFramework\BillDoorsFrameworkUtilities.csproj">
+      <Private>False</Private>
+    </ProjectReference>
+    <ProjectReference Include="..\..\MuzzleFlashInvoker\MuzzleFlashInvoker.csproj">
       <Private>False</Private>
     </ProjectReference>
   </ItemGroup>

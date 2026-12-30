@@ -20,6 +20,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BillDoorsPredefinedCharacte
 		{CBDB3D4C-1028-4050-8E7D-CEADE8EED77A} = {CBDB3D4C-1028-4050-8E7D-CEADE8EED77A}
 	EndProjectSection
 EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "MuzzleFlashInvoker", "..\MuzzleFlashInvoker\MuzzleFlashInvoker.csproj", "{4A457248-540F-4007-B691-BFA3BBDE61BE}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -54,6 +56,10 @@ Global
 		{778792FF-469C-4AA2-B3CC-F120A1C63436}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{778792FF-469C-4AA2-B3CC-F120A1C63436}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{778792FF-469C-4AA2-B3CC-F120A1C63436}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4A457248-540F-4007-B691-BFA3BBDE61BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4A457248-540F-4007-B691-BFA3BBDE61BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4A457248-540F-4007-B691-BFA3BBDE61BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4A457248-540F-4007-B691-BFA3BBDE61BE}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
