@@ -15,6 +15,7 @@ using Verse.Sound;
 
 namespace BillDoorsFramework
 {
+    [Obsolete]
     public class CompHomingProjectileHeightWorker : ThingComp
     {
         CompProperties_HomingProjectileHeightWorker Props => props as CompProperties_HomingProjectileHeightWorker;
@@ -50,6 +51,7 @@ namespace BillDoorsFramework
         }
     }
 
+    [Obsolete]
     public class CompProperties_HomingProjectileHeightWorker : CompProperties
     {
         public List<HomingProjectilePhase> PhaseList = new List<HomingProjectilePhase>();

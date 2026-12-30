@@ -67,7 +67,7 @@ namespace BillDoorsFramework
 
         public ModExt_NonSnapTurret ext => def.GetModExtension<ModExt_NonSnapTurret>();
 
-        public CompFireArc CompFireArc => this.GetComp<CompFireArc>();
+        public new CompFireArc CompFireArc => this.GetComp<CompFireArc>();
 
         public Vector3 turretOrientation => Vector3.forward.RotatedBy(curAngle);
 
@@ -197,12 +197,6 @@ namespace BillDoorsFramework
                     this.AllComps[i].PostDrawExtraSelectionOverlays();
                 }
             }
-        }
-        public void PostAdjustFireArc()
-        {
-            currentTargetInt = LocalTargetInfo.Invalid;
-            forcedTarget = LocalTargetInfo.Invalid;
-            TryFindNewTarget();
         }
     }
 }

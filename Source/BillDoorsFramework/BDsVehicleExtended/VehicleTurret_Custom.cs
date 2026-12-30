@@ -48,8 +48,8 @@ namespace BillDoorsFramework
 
     internal class ModExtension_TurretCustom : DefModExtension
     {
-        public LinearCurve turnSpeedCurve;
+        public LinearCurve turnSpeedCurve = null;
 
-        public LinearCurve rotateSpeedCurve;
+        public LinearCurve rotateSpeedCurve = null;
     }
 }

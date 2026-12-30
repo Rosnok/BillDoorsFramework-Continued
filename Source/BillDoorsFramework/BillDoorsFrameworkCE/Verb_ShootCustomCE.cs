@@ -248,22 +248,5 @@ namespace BillDoorsFramework
             TryCastShotDropItemWhenFire();
             return true;
         }
-        private float GetMinCollisionDistance(float targetDistance)
-        {
-            var shortRangeMinCollisionDistance = 1.5f;
-            var longRangeMinCollisionDistMult = 0.2f;
-            if (targetDistance <= shortRangeMinCollisionDistance / longRangeMinCollisionDistMult)
-            {
-                //For targets at close ranges, skip collisions up to 1.5 cells away (avoids shooter embrasure diagonal collisions),
-                //or 75% of the way to the target, whichever is closer.
-                return Mathf.Min(shortRangeMinCollisionDistance, targetDistance * 0.75f);
-            }
-            else
-            {
-                //At longer ranges, skip collisions on a small % of the flight path,
-                //so pawns don't blow themselves up or mag-dump into a wall if weapon sway causes the projectiles to glance hit an obstruction close to the LOS line.
-                return targetDistance * longRangeMinCollisionDistMult;
-            }
-        }
     }
 }

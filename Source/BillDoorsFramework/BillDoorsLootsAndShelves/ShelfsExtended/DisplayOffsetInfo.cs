@@ -68,11 +68,6 @@ namespace BillDoorsLootsAndShelves
 
         public void CycleRotOverride()
         {
-            if (rotOverride == null)
-            {
-                rotOverride = new Rot4(0);
-                return;
-            }
             if (rotOverride == Rot4.Invalid)
             {
                 rotOverride = Rot4.North;

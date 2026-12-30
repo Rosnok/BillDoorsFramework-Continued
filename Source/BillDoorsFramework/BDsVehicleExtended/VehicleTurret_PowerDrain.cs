@@ -67,6 +67,6 @@ namespace BillDoorsFramework
 
     internal class ModExtension_TurretPowerDrain : DefModExtension
     {
-        public float powerPerShot;
+        public float powerPerShot = 0f;
     }
 }

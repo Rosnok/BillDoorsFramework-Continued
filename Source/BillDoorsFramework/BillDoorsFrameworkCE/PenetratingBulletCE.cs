@@ -43,8 +43,6 @@ namespace BillDoorsFramework
 
         public CompPostPenetrationExplosive compExplosive => this.TryGetComp<CompPostPenetrationExplosive>();
 
-        IntVec3 cachedPosition;
-
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {
             base.SpawnSetup(map, respawningAfterLoad);

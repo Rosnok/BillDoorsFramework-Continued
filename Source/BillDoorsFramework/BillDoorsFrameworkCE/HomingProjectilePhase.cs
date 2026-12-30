@@ -16,6 +16,7 @@ using Verse.Sound;
 
 namespace BillDoorsFramework
 {
+    [Obsolete]
     public abstract class HomingProjectilePhase
     {
         float maxVerticalAngle = 45f;
@@ -63,6 +64,7 @@ namespace BillDoorsFramework
         public abstract float TargetHeight(ProjectileCE_Homing projectile, LocalTargetInfo targetInfo);
     }
 
+    [Obsolete]
     public class HomingProjectilePhase_Constant : HomingProjectilePhase
     {
         float height = 3.5f;
@@ -73,6 +75,7 @@ namespace BillDoorsFramework
         }
     }
 
+    [Obsolete]
     public class HomingProjectilePhase_Maintain : HomingProjectilePhase
     {
         public override float TargetHeight(ProjectileCE_Homing projectile, LocalTargetInfo targetInfo)
@@ -85,6 +88,7 @@ namespace BillDoorsFramework
         }
     }
 
+    [Obsolete]
     public class HomingProjectilePhase_Dive : HomingProjectilePhase
     {
         CollisionVertical victimVert;

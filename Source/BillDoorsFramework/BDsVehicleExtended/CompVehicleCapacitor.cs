@@ -10,7 +10,7 @@ namespace BillDoorsFramework
     [StaticConstructorOnStartup]
     public class CompVehicleCapacitor : VehicleComp
     {
-        public new CompProperties_VehicleCapacitor Props => (CompProperties_VehicleCapacitor)props;
+        public CompProperties_VehicleCapacitor Props => (CompProperties_VehicleCapacitor)props;
 
         public float Power => power;
 

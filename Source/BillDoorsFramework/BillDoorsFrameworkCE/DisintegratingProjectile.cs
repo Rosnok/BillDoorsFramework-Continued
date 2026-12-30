@@ -130,30 +130,6 @@ namespace BillDoorsFramework
             }
         }
 
-        float gravityTemp = -1;
-
-        float GravityTemp
-        {
-            get
-            {
-                if (gravityTemp < 0f)
-                {
-                    gravityTemp = CE_Utility.GravityConst;
-                    if (def.projectile is ProjectilePropertiesCE props)
-                    {
-                        this.gravityTemp = (float)props.Gravity;
-                    }
-                }
-                return gravityTemp;
-            }
-        }
-
-        protected float GetHeightAtTicks(int ticks)
-        {
-            var seconds = ((float)ticks) / GenTicks.TicksPerRealSecond;
-            return (float)Math.Round(shotHeight + shotSpeed * Mathf.Sin(shotAngle) * seconds - (GravityTemp * seconds * seconds) / 2f, 3);
-        }
-
         public override void Impact(Thing hitThing)
         {
             Map map = base.Map;

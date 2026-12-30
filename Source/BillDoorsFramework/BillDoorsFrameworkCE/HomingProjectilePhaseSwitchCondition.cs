@@ -15,14 +15,16 @@ using Verse.Sound;
 
 namespace BillDoorsFramework
 {
+    [Obsolete]
     public abstract class HomingProjectilePhaseSwitchCondition
     {
         public abstract bool ShouldInvoke(ProjectileCE_Homing projectile, LocalTargetInfo targetInfo);
     }
 
+    [Obsolete]
     public class HomingProjectilePhaseSwitchCondition_TimePassed : HomingProjectilePhaseSwitchCondition
     {
-        int tickPassed;
+        int tickPassed = 0;
 
         public override bool ShouldInvoke(ProjectileCE_Homing projectile, LocalTargetInfo targetInfo)
         {
@@ -30,9 +32,10 @@ namespace BillDoorsFramework
         }
     }
 
+    [Obsolete]
     public class HomingProjectilePhaseSwitchCondition_TargetDistance : HomingProjectilePhaseSwitchCondition
     {
-        float range;
+        float range = 0f;
 
         public override bool ShouldInvoke(ProjectileCE_Homing projectile, LocalTargetInfo targetInfo)
         {
@@ -40,9 +43,10 @@ namespace BillDoorsFramework
         }
     }
 
+    [Obsolete]
     public class HomingProjectilePhaseSwitchCondition_HeightAbove : HomingProjectilePhaseSwitchCondition
     {
-        float height;
+        float height = 0f;
 
         public override bool ShouldInvoke(ProjectileCE_Homing projectile, LocalTargetInfo targetInfo)
         {

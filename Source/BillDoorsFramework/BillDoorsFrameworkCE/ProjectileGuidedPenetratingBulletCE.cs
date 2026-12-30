@@ -69,7 +69,7 @@ namespace BillDoorsFramework
             base.Launch(launcher, origin, shotAngle, shotRotation, shotHeight, shotSpeed);
             double x = this.Destination.x - origin.x;
             double y = this.Destination.y - origin.y;
-            distance = (float)Math.Sqrt(x * x + y * y);
+            this.distance = (float)Math.Sqrt(x * x + y * y);
         }
 
         public override void Tick()

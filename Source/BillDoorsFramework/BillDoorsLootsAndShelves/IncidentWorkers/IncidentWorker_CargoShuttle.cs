@@ -9,8 +9,6 @@ namespace BillDoorsLootsAndShelves
     {
         Thing intendedThing;
 
-        CompWorldTileTargetable CompWorldTileTargetable;
-
         public CargoShuttleIncidentExtension cargoExtension => def.GetModExtension<CargoShuttleIncidentExtension>();
         protected override bool TryExecuteWorker(IncidentParms parms)
         {
