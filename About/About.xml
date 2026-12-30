@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-	<name>Bill Doors' Framework</name>
+	<name>Bill Doors' Framework - Continued</name>
 	<author>3HST Limited</author>
 	<packageId>3HSTltd.Framework</packageId>
 	<supportedVersions>
-		<li>1.4</li>
-		<li>1.5</li>
+		<li>1.6</li>
+		<li>1.7</li>
 	</supportedVersions>
 	<modDependencies>
 		<li>
@@ -23,5 +23,5 @@
 		<li>ceteam.combatextended</li>
 		<li>smashphil.vehicleframework</li>
 	</loadAfter>
-	<description>Placeholder</description>
+	<description>A collection of code used in most Bill Doors' mods</description>
 </ModMetaData>

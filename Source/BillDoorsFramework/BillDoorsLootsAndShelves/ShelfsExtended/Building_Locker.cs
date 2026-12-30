@@ -290,9 +290,40 @@ namespace BillDoorsLootsAndShelves
             }
         }
 
-        public float BeautyOffset => throw new NotImplementedException();
+        public float BeautyOffset
+        {
+            get
+            {
+                if (tempStorage == null || tempStorage.Count == 0) return 0f;
 
-        public string BeautyOffsetExplanation => throw new NotImplementedException();
+                float totalBeauty = 0f;
+                foreach (Thing thing in tempStorage)
+                {
+                    totalBeauty += thing.GetStatValue(StatDefOf.Beauty, true);
+                }
+                return totalBeauty;
+            }
+        }
+
+        public string BeautyOffsetExplanation
+        {
+            get
+            {
+                if (tempStorage == null || tempStorage.Count == 0) return null;
+
+                StringBuilder sb = new StringBuilder();
+                sb.AppendLine("BeautyFromContents".Translate() + ":");
+                foreach (Thing thing in tempStorage)
+                {
+                    float beauty = thing.GetStatValue(StatDefOf.Beauty, true);
+                    if (beauty != 0)
+                    {
+                        sb.AppendLine("  " + thing.LabelCap + ": " + beauty.ToStringByStyle(ToStringStyle.FloatTwo));
+                    }
+                }
+                return sb.ToString().TrimEnd();
+            }
+        }
 
         public void RefreshMaterial()
         {

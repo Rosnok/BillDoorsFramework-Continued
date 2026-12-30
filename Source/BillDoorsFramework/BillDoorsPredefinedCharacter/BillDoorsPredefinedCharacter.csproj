@@ -26,7 +26,7 @@
   <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
     <DebugType>none</DebugType>
     <Optimize>true</Optimize>
-    <OutputPath>..\..\..\1.5\Assemblies\</OutputPath>
+    <OutputPath>..\..\..\1.7\Assemblies\</OutputPath>
     <DefineConstants>TRACE</DefineConstants>
     <ErrorReport>prompt</ErrorReport>
     <WarningLevel>5</WarningLevel>
@@ -37,11 +37,6 @@
     </Reference>
     <Reference Include="Assembly-CSharp">
       <HintPath>..\..\..\..\..\..\..\GAME\Rimworld.v1.6.4630\RimWorldWin64_Data\Managed\Assembly-CSharp.dll</HintPath>
-      <Private>False</Private>
-    </Reference>
-    <Reference Include="BillDoorsFrameworkUtilities, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath>..\..\..\1.5\Assemblies\BillDoorsFrameworkUtilities.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="System" />
@@ -94,6 +89,11 @@
     <Analyzer Include="..\..\..\..\..\..\..\GAME\Rimworld.v1.6.4630\RimWorldWin64_Data\Managed\UnityEngine.CoreModule.dll" />
     <Analyzer Include="..\..\..\..\..\..\..\GAME\Rimworld.v1.6.4630\RimWorldWin64_Data\Managed\UnityEngine.IMGUIModule.dll" />
     <Analyzer Include="..\..\..\..\..\..\..\GAME\Rimworld.v1.6.4630\RimWorldWin64_Data\Managed\UnityEngine.TextRenderingModule.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BillDoorsFramework\BillDoorsFrameworkUtilities.csproj">
+      <Private>False</Private>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
