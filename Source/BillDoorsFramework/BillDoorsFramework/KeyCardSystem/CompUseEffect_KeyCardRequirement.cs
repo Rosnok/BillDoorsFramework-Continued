@@ -10,7 +10,7 @@ namespace BillDoorsFramework
 {
     public class CompUsable_KeyCardRequirement : CompUsable
     {
-        public CompProperties_Useable_KeyCardRequirement Props => (CompProperties_Useable_KeyCardRequirement)props;
+        public new CompProperties_Useable_KeyCardRequirement Props => (CompProperties_Useable_KeyCardRequirement)props;
 
         public Thing FindBestKeyCard(Pawn pawn)
         {

@@ -30,7 +30,7 @@ namespace BillDoorsFramework
         CompSecondaryVerb compSecondaryVerb => EquipmentSource.TryGetComp<CompSecondaryVerb>();
         CompSecondaryAmmo compSecondaryAmmo => EquipmentSource.TryGetComp<CompSecondaryAmmo>();
 
-        int currenBurstRandomIndex;
+        int currentBurstRandomIndex;
 
         public override void WarmupComplete()
         {
@@ -107,8 +107,8 @@ namespace BillDoorsFramework
         {
             if (DataRandProj != null)
             {
-                currenBurstRandomIndex = Rand.Range(0, DataRandProj.projectiles.Count - 1);
-                verbProps.defaultProjectile = DataRandProj.projectiles[currenBurstRandomIndex];
+                currentBurstRandomIndex = Rand.Range(0, DataRandProj.projectiles.Count);
+                verbProps.defaultProjectile = DataRandProj.projectiles[currentBurstRandomIndex];
             }
         }
 

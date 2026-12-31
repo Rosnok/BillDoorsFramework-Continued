@@ -5,13 +5,13 @@ namespace BillDoorsFramework
 {
     public class ExplosionData
     {
-        public float radius = 1.9f;
+        public float explosiveRadius = 1.9f;
 
-        public DamageDef damType;
+        public DamageDef explosiveDamageType;
 
-        public int damAmount = -1;
+        public int damageAmountBase = -1;
 
-        public float armorPenetration = -1f;
+        public float armorPenetrationBase = -1f;
 
         public ThingDef postExplosionSpawnThingDef;
 
@@ -51,7 +51,7 @@ namespace BillDoorsFramework
                 effecter.Trigger(new TargetInfo(cell, map), new TargetInfo(cell, map));
                 effecter.Cleanup();
             }
-            GenExplosion.DoExplosion(center: cell, map: map, radius: radius, damType: damType, instigator: instigator, damAmount: damAmount, armorPenetration: armorPenetration, explosionSound: explosionSound, weapon: null, projectile: null, intendedTarget: null,
+            GenExplosion.DoExplosion(center: cell, map: map, radius: explosiveRadius, damType: explosiveDamageType, instigator: instigator, damAmount: damageAmountBase, armorPenetration: armorPenetrationBase, explosionSound: explosionSound, weapon: null, projectile: null, intendedTarget: null,
     postExplosionSpawnThingDef: postExplosionSpawnThingDef,
     postExplosionSpawnChance: postExplosionSpawnChance,
     postExplosionSpawnThingCount: postExplosionSpawnThingCount,

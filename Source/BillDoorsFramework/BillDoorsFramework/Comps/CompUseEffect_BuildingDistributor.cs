@@ -6,7 +6,7 @@ namespace BillDoorsFramework
 {
     public class CompUseEffect_BuildingDistributor : CompUseEffect
     {
-        public new CompProperties_BuildingDistributor Props
+        public CompProperties_BuildingDistributor Props
         {
             get { return (CompProperties_BuildingDistributor)this.props; }
         }

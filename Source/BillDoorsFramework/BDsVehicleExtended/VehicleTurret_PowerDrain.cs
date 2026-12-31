@@ -1,5 +1,4 @@
-﻿using System.Linq;
-using Vehicles;
+﻿using Vehicles;
 using Verse;
 
 namespace BillDoorsFramework
@@ -19,28 +18,8 @@ namespace BillDoorsFramework
             vehicleDef = vehicle.VehicleDef;
         }
 
-        public VehicleTurret_PowerDrain(VehiclePawn vehicle, VehicleTurret reference)
+        public VehicleTurret_PowerDrain(VehiclePawn vehicle, VehicleTurret reference) : base(vehicle, reference)
         {
-            this.vehicle = vehicle;
-            vehicleDef = vehicle.VehicleDef;
-
-            uniqueID = Find.UniqueIDsManager.GetNextThingID();
-            def = reference.def;
-
-            gizmoLabel = reference.gizmoLabel;
-
-            key = reference.key;
-
-            targetPersists = reference.def.turretType == TurretType.Static ? false : reference.targetPersists;
-            autoTargeting = reference.def.turretType == TurretType.Static ? false : reference.autoTargeting;
-            manualTargeting = reference.def.turretType == TurretType.Static ? false : reference.manualTargeting;
-
-            currentFireMode = 0;
-            currentFireIcon = base.OverheatIcons.FirstOrDefault();
-            ticksSinceLastShot = 0;
-            burstsTillWarmup = 0;
-
-            TurretRotation = reference.defaultAngleRotated;
         }
 
         public override bool TurretDisabled
@@ -52,6 +31,14 @@ namespace BillDoorsFramework
                     return true;
                 }
                 return base.TurretDisabled;
+            }
+        }
+
+        public override void FireTurret()
+        {
+            if (capacitor == null || ext == null || capacitor.Power >= ext.powerPerShot)
+            {
+                base.FireTurret();
             }
         }
 

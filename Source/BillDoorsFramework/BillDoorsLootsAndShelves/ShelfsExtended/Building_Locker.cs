@@ -453,30 +453,6 @@ namespace BillDoorsLootsAndShelves
             base.Destroy(mode);
         }
 
-        public override void TickRare()
-        {
-            base.TickRare();
-            if (!IsContentsSuspended)
-            {
-                for (int i = 0; i < tempStorage.Count; i++)
-                {
-                    tempStorage[i].TickRare();
-                }
-            }
-        }
-
-        public override void TickLong()
-        {
-            base.TickLong();
-            if (!IsContentsSuspended)
-            {
-                for (int i = 0; i < tempStorage.Count; i++)
-                {
-                    tempStorage[i].TickLong();
-                }
-            }
-        }
-
         public override string GetInspectString()
         {
             StringBuilder stringBuilder = new StringBuilder();

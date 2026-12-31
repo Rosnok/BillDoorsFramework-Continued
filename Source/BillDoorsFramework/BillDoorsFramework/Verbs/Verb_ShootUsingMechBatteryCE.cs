@@ -30,8 +30,6 @@ namespace BillDoorsFramework
             }
         }
 
-        int currenBurstRandomIndex;
-
         public override void WarmupComplete()
         {
             if (DataProj != null)

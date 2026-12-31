@@ -7,7 +7,7 @@ namespace BillDoorsFramework
     {
         private string nodeToAdd = "comps";
 
-        private XmlContainer value;
+        private XmlContainer value = null;
 
         protected override bool ApplyWorker(XmlDocument xml)
         {

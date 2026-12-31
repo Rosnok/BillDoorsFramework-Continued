@@ -25,9 +25,6 @@ namespace BillDoorsFramework
         ModExtension_MultiShot DataMultiShot => EquipmentSource.def.GetModExtension<ModExtension_MultiShot>();
         CompSecondaryVerb compSecondaryVerb => EquipmentSource.TryGetComp<CompSecondaryVerb>();
 
-
-        int currenBurstRandomIndex;
-
         public override void WarmupComplete()
         {
             RandomizeProjectile();

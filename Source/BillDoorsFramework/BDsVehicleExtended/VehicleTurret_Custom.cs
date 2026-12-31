@@ -1,5 +1,4 @@
 ﻿using SmashTools;
-using System.Linq;
 using Vehicles;
 using Verse;
 using Verse.Noise;
@@ -20,29 +19,9 @@ namespace BillDoorsFramework
             vehicleDef = vehicle.VehicleDef;
         }
 
-        public VehicleTurret_Custom(VehiclePawn vehicle, VehicleTurret_Custom reference)
+        public VehicleTurret_Custom(VehiclePawn vehicle, VehicleTurret_Custom reference) : base(vehicle, reference)
         {
-            this.vehicle = vehicle;
-            vehicleDef = vehicle.VehicleDef;
-
-            uniqueID = Find.UniqueIDsManager.GetNextThingID();
-            def = reference.def;
-
-            gizmoLabel = reference.gizmoLabel;
-
-            key = reference.key;
             turretComponentKey = reference.turretComponentKey;
-
-            targetPersists = reference.def.turretType != TurretType.Static && reference.targetPersists;
-            autoTargeting = reference.def.turretType != TurretType.Static && reference.autoTargeting;
-            manualTargeting = reference.def.turretType != TurretType.Static && reference.manualTargeting;
-
-            currentFireMode = 0;
-            currentFireIcon = base.OverheatIcons.FirstOrDefault();
-            ticksSinceLastShot = 0;
-            burstsTillWarmup = 0;
-
-            TurretRotation = reference.defaultAngleRotated;
         }
     }
 

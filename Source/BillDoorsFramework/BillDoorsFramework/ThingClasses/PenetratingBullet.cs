@@ -9,8 +9,8 @@ namespace BillDoorsFramework
 {
     public class PenetratingBullet : Bullet
     {
-        public float PenetratingPowerBase => def.projectile.GetArmorPenetration(launcher) * PenetrationFloorPercentage;
-        public override float ArmorPenetration => Extension == null ? def.projectile.GetArmorPenetration(launcher) : def.projectile.GetArmorPenetration(launcher) * (penetratingPower / MaxPenetratingPower);
+        public float PenetratingPowerBase => def.projectile.GetArmorPenetration(equipment) * PenetrationFloorPercentage;
+        public override float ArmorPenetration => Extension == null ? def.projectile.GetArmorPenetration(equipment) : def.projectile.GetArmorPenetration(equipment) * (penetratingPower / MaxPenetratingPower);
 
         public bool ShouldTerminate;
 
@@ -49,7 +49,7 @@ namespace BillDoorsFramework
             base.SpawnSetup(map, respawningAfterLoad);
             if (def.projectile.damageDef.armorCategory == DamageArmorCategoryDefOf.Sharp)
             {
-                penetratingPower = def.projectile.GetArmorPenetration(launcher);
+                penetratingPower = def.projectile.GetArmorPenetration(equipment);
                 if (Extension != null)
                 {
                     penetratingPower *= Extension.penetrationPotentialMultiplier;
@@ -248,7 +248,7 @@ namespace BillDoorsFramework
             landed = false;
             if (hitThing == null)
             {
-                if (Rand.Chance(ArmorPenetration / def.projectile.GetArmorPenetration(launcher)))
+                if (Rand.Chance(ArmorPenetration / def.projectile.GetArmorPenetration(equipment)))
                 {
                     removeValue = BounceEquivalent;
                 }

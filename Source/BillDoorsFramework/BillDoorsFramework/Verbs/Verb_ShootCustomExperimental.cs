@@ -102,8 +102,8 @@ namespace BillDoorsFramework
             DefModExtension_ShootUsingRandomProjectile DataRandProj = verb.EquipmentCompSource.parent.def.GetModExtension<DefModExtension_ShootUsingRandomProjectile>();
             if (DataRandProj != null)
             {
-                int currenBurstRandomIndex = Rand.Range(0, DataRandProj.projectiles.Count - 1);
-                verb.verbProps.defaultProjectile = DataRandProj.projectiles[currenBurstRandomIndex];
+                int currentBurstRandomIndex = Rand.Range(0, DataRandProj.projectiles.Count);
+                verb.verbProps.defaultProjectile = DataRandProj.projectiles[currentBurstRandomIndex];
             }
         }
 

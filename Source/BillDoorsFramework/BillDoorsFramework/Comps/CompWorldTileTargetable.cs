@@ -62,7 +62,7 @@ namespace BillDoorsFramework
         {
             if (!target.IsValid)
             {
-                Messages.Message("MessageTransportersDestinationIsInvalid".Translate(), MessageTypeDefOf.RejectInput, historical: false);
+                Messages.Message("MessageTransportPodsDestinationIsInvalid".Translate(), MessageTypeDefOf.RejectInput, historical: false);
                 return false;
             }
             if (target.WorldObject is MapParent mapParent)

@@ -6,7 +6,7 @@ namespace BillDoorsFramework
 {
     public class CompUseEffect_DropItem : CompUseEffect
     {
-        public new CompProperties_DropThing Props
+        public CompProperties_DropThing Props
         {
             get { return (CompProperties_DropThing)this.props; }
         }

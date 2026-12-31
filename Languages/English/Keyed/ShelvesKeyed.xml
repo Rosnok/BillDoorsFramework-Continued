@@ -37,4 +37,5 @@
 	<BDshelves_CancelRequestDesc>Cancel the current request. Requests in transit will not be cancelled.</BDshelves_CancelRequestDesc>
 	<BDshelves_RequestingItem>Requesting {0}</BDshelves_RequestingItem>
 	<BDshelves_SwapInfoTip>Hold {0} and click to swap this item with previous/next one.</BDshelves_SwapInfoTip>
+	<BeautyFromContents>Beauty from contents</BeautyFromContents>
 </LanguageData>

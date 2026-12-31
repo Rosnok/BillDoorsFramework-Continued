@@ -90,11 +90,8 @@ namespace BillDoorsFramework
                 rect = rect.ContractedBy(3f);
             }
             Color color2 = GUI.color;
-            if (bgTex != null)
-            {
-                GUI.color = bgTex;
-                GUI.DrawTexture(rect, BaseContent.WhiteTex);
-            }
+            GUI.color = bgTex;
+            GUI.DrawTexture(rect, BaseContent.WhiteTex);
             Rect result = rect;
             rect.width *= fillPercent;
             GUI.color = fillTex;

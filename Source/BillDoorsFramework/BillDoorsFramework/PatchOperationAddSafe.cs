@@ -5,8 +5,8 @@ namespace BillDoorsFramework
 {
     public class PatchOperationAddSafe : PatchOperationPathed
     {
-        private string testName;
-        private XmlContainer value;
+        private string testName = null;
+        private XmlContainer value = null;
 
         protected override bool ApplyWorker(XmlDocument xml)
         {

@@ -99,6 +99,7 @@ namespace BillDoorsFramework
                 if (Input.GetMouseButtonDown(2))
                 {
                     EditingSpan = !EditingSpan;
+                    EditingSpanLineLength = Props.spanRange.Span / Mathf.Max(NewSpan - Props.spanRange.min, 1f) * (EditingLineLength - DiagonalLength);
                 }
                 if (EditingSpan)
                 {
