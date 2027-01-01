@@ -46,4 +46,5 @@
 
 	<!-- EN: Press {0} to show field of fire -->
   <BDF_ShowLosTip>按下 {0} 显示射界</BDF_ShowLosTip>
+  <PLA_NotInUse>未使用</PLA_NotInUse>
 </LanguageData>

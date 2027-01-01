@@ -26,4 +26,5 @@
 	<BD_RechargePower>Recharge power consumption</BD_RechargePower>
 
 	<BDF_ShowLosTip>Press {0} to show field of fire</BDF_ShowLosTip>
+	<PLA_NotInUse>Not in use</PLA_NotInUse>
 </LanguageData>

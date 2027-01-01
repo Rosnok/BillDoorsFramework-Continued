@@ -138,7 +138,7 @@ namespace BillDoorsFramework
         {
             Command_Action Edit = new Command_Action();
             Edit.defaultLabel = "L";
-            Edit.defaultDesc = "Right click to save change\nLeft click to cancel change\nMiddle click to edit span";
+            Edit.defaultDesc = "Left click to save change\nRight click to cancel change\nMiddle click to edit span";
             Edit.icon = ContentFinder<Texture2D>.Get("UI/Commands/Halt", true);
             Edit.action = delegate
             {

@@ -151,7 +151,7 @@ namespace BillDoorsFramework
                     burstShotsLeft--;
                     if (barrelCount > 1)
                     {
-                        MuzzleFlashInvoker.MuzzleFlashInvoker.SpawnMuzzleFlash(this, Rand.Range(0, barrelCount - 1));
+                        MuzzleFlashInvoker.MuzzleFlashInvoker.SpawnMuzzleFlash(this, Rand.Range(0, barrelCount));
                     }
                 }
             }

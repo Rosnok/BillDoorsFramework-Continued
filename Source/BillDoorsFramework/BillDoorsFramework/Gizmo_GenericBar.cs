@@ -57,7 +57,6 @@ namespace BillDoorsFramework
             if (stageCount > 1)
             {
                 float pctDelta = 1 / stageCount;
-                Log.Message(pctDelta);
                 for (float thresholdPct = pctDelta; thresholdPct < 1; thresholdPct += pctDelta)
                 {
                     DoBarThreshold(thresholdPct);

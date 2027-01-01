@@ -46,6 +46,10 @@ namespace BillDoorsFramework
         public override void SpawnSetup(Map map, bool respawningAfterLoad)
         {
             base.SpawnSetup(map, respawningAfterLoad);
+            if (respawningAfterLoad)
+            {
+                return;
+            }
             penetratingPower = ((ProjectilePropertiesCE)this.def.projectile).armorPenetrationSharp;
             if (Extension != null)
             {
@@ -247,8 +251,16 @@ namespace BillDoorsFramework
             base.ExposeData();
             Scribe_Collections.Look(ref attackedThings, "attackedThings", LookMode.Reference);
             Scribe_Values.Look(ref penetratingPower, "penetratingPower");
+            Scribe_Values.Look(ref MaxPenetratingPower, "MaxPenetratingPower", penetratingPower);
+            Scribe_Values.Look(ref ticksToDetonation, "ticksToDetonation", 100);
+            Scribe_Values.Look(ref fuseActivated, "fuseActivated");
+            if (Scribe.mode == LoadSaveMode.PostLoadInit)
+            {
+                attackedThings ??= new List<Thing>();
+                attackedThings.RemoveAll(t => t == null);
+            }
         }
-        public static bool canDestroyNow = true;
+        public bool canDestroyNow = true;
         public List<Thing> attackedThings = new List<Thing>();
         public float penetratingPower;
     }

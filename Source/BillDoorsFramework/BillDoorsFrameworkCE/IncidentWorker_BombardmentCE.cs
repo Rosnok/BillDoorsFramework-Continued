@@ -60,7 +60,6 @@ namespace BillDoorsFramework
         private void LaunchMissile(IncidentParms parms, IntVec3 origin, IntVec3 pos)
         {
             Map map = (Map)parms.target;
-            Log.Message(parms.spawnCenter.ToString());
             ProjectileCE projectile = (ProjectileCE)ThingMaker.MakeThing(extension.possibleThings.RandomElement(), null);
             GenSpawn.Spawn(projectile, pos, map);
             projectile.Launch(projectile, new Vector2(pos.x, pos.z), -1.57079633f, 0, 100, 100);

@@ -184,6 +184,7 @@ namespace BillDoorsFramework
         {
             mainVerb = EquipmentSource.PrimaryVerb;
             secondaryVerb = (Verb)Activator.CreateInstance(Props.verbProps.verbClass);
+            secondaryVerb.loadID = mainVerb.loadID;
             secondaryVerb.verbProps = Props.verbProps;
             secondaryVerb.verbTracker = new VerbTracker(EquipmentSource);
             secondaryVerb.caster = mainVerb.Caster;

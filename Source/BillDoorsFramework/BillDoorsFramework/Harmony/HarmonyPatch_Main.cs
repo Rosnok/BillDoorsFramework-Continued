@@ -68,10 +68,6 @@ namespace BillDoorsFramework
                 Log.Error("error");
                 return list;
             }
-            else
-            {
-                Log.Message($"patched at {index} {list[index].opcode.OpCodeType} {list[index].opcode == OpCodes.Ldc_I4_1}");
-            }
 
             /*list[index] = new CodeInstruction(OpCodes.Ldloc_1);
             list.InsertRange(index, new CodeInstruction[]
@@ -132,10 +128,6 @@ namespace BillDoorsFramework
                 Log.Error("error");
                 return list;
             }
-            else
-            {
-                Log.Message($"man turret reload patched at {index} {list[index].opcode.OpCodeType} {list[index].opcode == OpCodes.Ldc_I4_1}");
-            }
 
             // Get the pawn from the same place the original code does (line [0-2])
             list.InsertRange(index + 1, new CodeInstruction[]
@@ -189,10 +181,6 @@ namespace BillDoorsFramework
             {
                 Log.Error("error");
                 return list;
-            }
-            else
-            {
-                Log.Message($"man turret reserve patched at {index} {list[index].opcode} {list[index].opcode.OpCodeType} {list[index].opcode == OpCodes.Ldc_I4_1}");
             }
             list.InsertRange(index + 1, new CodeInstruction[]
                 {

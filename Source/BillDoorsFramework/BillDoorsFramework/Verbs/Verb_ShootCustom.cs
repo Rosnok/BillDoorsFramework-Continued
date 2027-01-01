@@ -81,10 +81,13 @@ namespace BillDoorsFramework
 
         public bool AvailableMechBattery()
         {
-            Need_MechEnergy battery = CasterPawn?.needs.TryGetNeed<Need_MechEnergy>();
-            if (battery != null)
+            if (ModLister.BiotechInstalled && DataMechBattery != null)
             {
-                return battery.CurLevel > DataMechBattery.energyConsumption;
+                Need_MechEnergy battery = CasterPawn?.needs?.TryGetNeed<Need_MechEnergy>();
+                if (battery != null)
+                {
+                    return battery.CurLevel > DataMechBattery.energyConsumption;
+                }
             }
             return true;
         }

@@ -36,6 +36,10 @@ namespace BillDoorsFramework
             if (turretGunInt == null) yield break;
             foreach (var comp in TurretGun.AllComps)
             {
+                if (comp is CompAmmoUser)
+                {
+                    continue;
+                }
                 foreach (var gizmo in comp.CompGetGizmosExtra())
                 {
                     yield return gizmo;
